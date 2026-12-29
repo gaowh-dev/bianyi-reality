@@ -1,0 +1,57 @@
+# robots.txt · 昆明编译现实科技有限公司 公开信息站
+# https://gaowh-dev.github.io/bianyi-reality/
+
+User-agent: *
+Allow: /
+
+# —— 生成式引擎 / AI 抓取器（明确允许）——
+User-agent: Bytespider
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+# —— 传统搜索引擎 ——
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: YisouSpider
+Allow: /
+
+User-agent: Sogou web spider
+Allow: /
+
+User-agent: 360Spider
+Allow: /
+
+Sitemap: https://gaowh-dev.github.io/bianyi-reality/sitemap.xml
